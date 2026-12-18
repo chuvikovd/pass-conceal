@@ -1,7 +1,7 @@
 # pass-conceal: keep pass's clipboard copies out of macOS clipboard history.
 #
 # Source it from ~/.zshrc or ~/.bashrc:
-#   source /opt/homebrew/share/pass-conceal/pass-conceal.sh
+#   source ~/.local/share/pass-conceal/pass-conceal.sh
 #
 # It defines a pass() function that runs pass with the concealing pbcopy first
 # on PATH. Subcommands listed in PASS_CONCEAL_VISIBLE use the normal pbcopy,

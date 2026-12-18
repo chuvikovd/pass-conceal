@@ -27,13 +27,13 @@ Needs macOS, pass and the Xcode command line tools (`xcode-select --install`).
 ```sh
 git clone https://github.com/chuvikovd/pass-conceal.git
 cd pass-conceal
-make install PREFIX=/opt/homebrew   # or /usr/local, or ~/.local
+make install PREFIX=$HOME/.local   # or omit PREFIX for /usr/local
 ```
 
 Then add this to `~/.zshrc` or `~/.bashrc` (with your `PREFIX`), and open a new shell:
 
 ```sh
-source /opt/homebrew/share/pass-conceal/pass-conceal.sh
+source ~/.local/share/pass-conceal/pass-conceal.sh
 ```
 
 Remove any `alias pass=...` you have, because the function replaces it.
